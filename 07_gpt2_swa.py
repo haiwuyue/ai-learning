@@ -1,4 +1,4 @@
-"""以 NSL-gpt2(task2).py 为模板的滑动窗口 Attention + KV Cache 教学实现。
+"""以 gpt2_KVcache.py 为模板的滑动窗口 Attention + KV Cache 教学实现。
 
 保留 gelu / softmax / layer_norm / linear / ffn / attention / mha /
 transformer_block / gpt2 / generate / main 的计算层次和逐 head 写法。
