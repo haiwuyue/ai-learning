@@ -1,0 +1,30 @@
+# Model weights (downloaded automatically by utils.py)
+/models/
+models/
+
+# Experiment outputs & logs
+results/
+outputs/
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+Desktop.ini
