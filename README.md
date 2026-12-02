@@ -16,8 +16,6 @@
 | 04 | MoE（混合专家模型） | [`04_gpt2_moe.py`](./04_gpt2_moe.py) | [MTP与MoE](https://zhuanlan.zhihu.com/p/2096380951697871456) |
 | 05 | MTP（Multi-Token Prediction） | [`05_gpt2_mtp.py`](./05_gpt2_mtp.py) | [MTP与MoE](https://zhuanlan.zhihu.com/p/2096380951697871456) |
 | 06 | Hybrid 混合架构（Attention + GDN） | [`06_gpt2_hybrid_gdn.py`](./06_gpt2_hybrid_gdn.py) | *Hybrid混合架构与GDN（Gated DeltaNet）学习*（即将发布） |
-| 07 | SWA（滑动窗口注意力 + KV Cache） | [`07_gpt2_swa.py`](./07_gpt2_swa.py) | *Hybrid混合架构与GDN（Gated DeltaNet）学习*（即将发布） |
-
 ---
 
 ## 目录结构
@@ -66,8 +64,6 @@ python 03_gpt2_speculative.py "你的提示词" --n_tokens_to_generate 40 --draf
 # Hybrid (Attention + GDN) 架构演示
 python 06_gpt2_hybrid_gdn.py "你的提示词" --architecture=hybrid --hybrid_pattern="gdn,attention" --n_tokens_to_generate 20 --model_size "124M"
 
-# SWA 滑动窗口注意力演示
-python 07_gpt2_swa.py "你的提示词" --n_tokens_to_generate 20 --model_size "124M"
 ```
 
 
