@@ -1,8 +1,5 @@
 """GPT-2 / Attention + Gated Delta Rule 教学推理。
 
-hybird 是原文件名，通常拼写为 hybrid。这里实现 GDN 核心递推，
-不是论文完整 GDN：省略 short convolution、输出门及额外输出归一化。
-GPT-2 的 QKV 可用来演示数据流，但新门参数未经训练，不能保证生成质量。
 """
 
 import math
