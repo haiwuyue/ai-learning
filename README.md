@@ -64,7 +64,7 @@ python 02_gpt2_kv_cache.py "你的提示词" --n_tokens_to_generate 40 --model_s
 python 03_gpt2_speculative.py "你的提示词" --n_tokens_to_generate 40 --draft_model_size "124M" --target_model_size "1558M"
 
 # Hybrid (Attention + GDN) 架构演示
-python 06_gpt2_hybrid_gdn.py "你的提示词" --n_tokens_to_generate 20 --model_size "124M"
+python 06_gpt2_hybrid_gdn.py "你的提示词" --architecture=hybrid --n_tokens_to_generate 20 --model_size "124M"
 
 # SWA 滑动窗口注意力演示
 python 07_gpt2_swa.py "你的提示词" --n_tokens_to_generate 20 --model_size "124M"
